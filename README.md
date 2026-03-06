@@ -1,0 +1,2 @@
+# SirKasir
+kasir sederhana
